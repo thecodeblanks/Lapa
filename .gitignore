@@ -1,0 +1,12 @@
+bin/
+obj/
+build/
+x64/
+lapa_native/x64/
+lapa_native/build/
+Lapa/lapa_native.dll
+.vs/
+*.user
+*.suo
+*.zip
+release/

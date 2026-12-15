@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>Lapa</AssemblyName>
+    <RootNamespace>Lapa</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>x64</PlatformTarget>
+    <SelfContained>false</SelfContained>
+    <ApplicationIcon>Resources\codeblanks.ico</ApplicationIcon>
+    <Product>Lapa</Product>
+    <Description>Snow that falls and settles on your Windows desktop.</Description>
+    <Company>CodeBlanks</Company>
+    <Authors>CodeBlanks</Authors>
+    <Copyright>© 2026 CodeBlanks</Copyright>
+    <Version>0.1.0</Version>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <FileVersion>0.1.0.0</FileVersion>
+    <InformationalVersion>0.1.0</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <!-- Keep the build machine's folder paths out of the published binaries. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
+  </PropertyGroup>
+
+  <Target Name="CopyLapaNative" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\x64\$(Configuration)\lapa_native.dll;$(MSBuildProjectDirectory)\..\x64\$(Configuration)\snow_core.dll" DestinationFolder="$(OutDir)" SkipUnchangedFiles="false" />
+  </Target>
+
+</Project>

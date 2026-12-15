@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Lapa/Lapa.csproj">
+    <BuildDependency Project="lapa_native/lapa_native.vcxproj" />
+    <Platform Solution="Debug|x64" Project="AnyCPU" />
+    <Platform Solution="Release|x64" Project="AnyCPU" />
+  </Project>
+  <Project Path="lapa_native/lapa_native.vcxproj" Id="6b0e7a52-3c1d-4f7e-9a51-2d8c4e5f1a07" />
+</Solution>

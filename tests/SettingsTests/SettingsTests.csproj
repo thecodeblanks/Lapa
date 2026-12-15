@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Lapa\AppSettings.cs" Link="AppSettings.cs" />
+    <Compile Include="..\..\Lapa\Native.cs" Link="Native.cs" />
+    <Compile Include="..\..\Lapa\Strings.cs" Link="Strings.cs" />
+  </ItemGroup>
+</Project>
